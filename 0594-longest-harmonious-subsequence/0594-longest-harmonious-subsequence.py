@@ -1,19 +1,18 @@
 class Solution(object):
     def findLHS(self, nums):
-        """
-        return longest subsequence
-        """
+        nums.sort()
         l,r=0,1
-        h={}
-        for n in nums:
-            h[n]=h.get(n,0)+1
-        
-        h=dict(sorted(h.items()))
-        m=0
-        for key in h:
-            if (key+1) in h:
-                m=max(m,h[key]+h[key+1])
-        return m
+        longest=0
+        while r<len(nums):
+            while nums[r]-nums[l]>1:
+                l+=1
+            if nums[r]-nums[l]==1:
+                longest=max(longest,(r-l)+1)
+            r+=1
+        return longest
+            
+
+
 
 
         
