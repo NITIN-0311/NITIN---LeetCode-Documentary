@@ -23,18 +23,6 @@ class Solution(object):
         
         return -1
 
-        ptr1,ptr2=0,0
 
-        while ptr1<len(nums1) and ptr2<len(nums2):
-            if nums1[ptr1]==nums2[ptr2]:
-                return nums1[ptr1]
-            
-            if nums1[ptr1]>nums2[ptr2]:
-                ptr2+=1
-            else:
-                ptr1+=1
-
-        return -1
-                
         
         
