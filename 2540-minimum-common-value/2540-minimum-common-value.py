@@ -1,3 +1,5 @@
+from bisect import bisect_left
+
 class Solution(object):
     def getCommon(self, nums1, nums2):
         """
@@ -12,6 +14,14 @@ class Solution(object):
                 then - nums2[ptr] doesnt exist in nums1
             else:
         """
+
+        for n in nums1:
+            idx=bisect_left(nums2,n)
+
+            if idx<len(nums2) and nums2[idx]==n:
+                return n
+        
+        return -1
 
         ptr1,ptr2=0,0
 
