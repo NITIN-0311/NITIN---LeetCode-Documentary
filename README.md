@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0022-generate-parentheses) |
 | [0046-permutations](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0046-permutations) |
+| [0401-binary-watch](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0401-binary-watch) |
 ## String
 |  |
 | ------- |
@@ -55,4 +56,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0022-generate-parentheses) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0401-binary-watch](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0401-binary-watch) |
 <!---LeetCode Topics End-->
