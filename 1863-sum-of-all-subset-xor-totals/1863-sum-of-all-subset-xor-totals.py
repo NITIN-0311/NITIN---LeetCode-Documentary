@@ -13,8 +13,7 @@ class Solution:
             if index==len(nums):
                 #res.append(temp[:])
                 return
-            
-          
+                      
             temp.append(nums[index])
             res.append(temp[:])
             sumXor(index+1,temp)
