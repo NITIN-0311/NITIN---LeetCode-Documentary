@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/2520-count-the-digits-that-divide-a-number) |
 ## Combinatorics
 |  |
 | ------- |
