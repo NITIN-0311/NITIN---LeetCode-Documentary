@@ -73,11 +73,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0078-subsets) |
+| [0231-power-of-two](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0231-power-of-two) |
 | [0401-binary-watch](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0401-binary-watch) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Math
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0258-add-digits) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1518-water-bottles](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1518-water-bottles) |
@@ -104,4 +106,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0258-add-digits) |
+## Recursion
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
