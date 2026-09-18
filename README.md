@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0283-move-zeroes) |
 | [0594-longest-harmonious-subsequence](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0594-longest-harmonious-subsequence) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2540-minimum-common-value](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/2540-minimum-common-value) |
 ## Two Pointers
 |  |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1518-water-bottles](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1518-water-bottles) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/2520-count-the-digits-that-divide-a-number) |
 ## Combinatorics
 |  |
@@ -113,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0258-add-digits) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Recursion
 |  |
 | ------- |
@@ -121,4 +124,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0069-sqrtx) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1979-find-greatest-common-divisor-of-array) |
 <!---LeetCode Topics End-->
