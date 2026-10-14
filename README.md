@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0069-sqrtx) |
 | [0231-power-of-two](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0258-add-digits) |
+| [0670-maximum-swap](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0670-maximum-swap) |
 | [0728-self-dividing-numbers](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0728-self-dividing-numbers) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1399-count-largest-group](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1399-count-largest-group) |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0409-longest-palindrome](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0409-longest-palindrome) |
+| [0670-maximum-swap](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0670-maximum-swap) |
 ## Simulation
 |  |
 | ------- |
