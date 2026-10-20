@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0728-self-dividing-numbers](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0728-self-dividing-numbers) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1399-count-largest-group](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1399-count-largest-group) |
+| [1492-the-kth-factor-of-n](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1492-the-kth-factor-of-n) |
 | [1518-water-bottles](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1518-water-bottles) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0258-add-digits) |
+| [1492-the-kth-factor-of-n](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1492-the-kth-factor-of-n) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Recursion
 |  |
@@ -139,4 +141,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Prime Factorization
+|  |
+| ------- |
+| [1492-the-kth-factor-of-n](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1492-the-kth-factor-of-n) |
 <!---LeetCode Topics End-->
