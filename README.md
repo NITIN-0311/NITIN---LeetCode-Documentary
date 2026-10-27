@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0022-generate-parentheses) |
+| [0043-multiply-strings](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0043-multiply-strings) |
 | [0409-longest-palindrome](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0409-longest-palindrome) |
 | [0541-reverse-string-ii](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0541-reverse-string-ii) |
 | [0771-jewels-and-stones](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0771-jewels-and-stones) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0007-reverse-integer) |
+| [0043-multiply-strings](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0043-multiply-strings) |
 | [0069-sqrtx](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0069-sqrtx) |
 | [0231-power-of-two](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0258-add-digits) |
@@ -117,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0043-multiply-strings) |
 | [0258-add-digits](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0258-add-digits) |
 | [1518-water-bottles](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1518-water-bottles) |
 ## Number Theory
