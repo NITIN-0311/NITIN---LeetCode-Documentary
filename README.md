@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0409-longest-palindrome) |
 | [0594-longest-harmonious-subsequence](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0594-longest-harmonious-subsequence) |
 | [0771-jewels-and-stones](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0771-jewels-and-stones) |
+| [0869-reordered-power-of-2](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0869-reordered-power-of-2) |
 | [1399-count-largest-group](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1399-count-largest-group) |
 | [2540-minimum-common-value](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/2540-minimum-common-value) |
 ## Sliding Window
@@ -41,10 +42,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0594-longest-harmonious-subsequence](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0594-longest-harmonious-subsequence) |
+| [0869-reordered-power-of-2](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0869-reordered-power-of-2) |
 ## Counting
 |  |
 | ------- |
 | [0594-longest-harmonious-subsequence](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0594-longest-harmonious-subsequence) |
+| [0869-reordered-power-of-2](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0869-reordered-power-of-2) |
 | [1399-count-largest-group](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1399-count-largest-group) |
 ## Binary Search
 |  |
@@ -96,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0670-maximum-swap](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0670-maximum-swap) |
 | [0728-self-dividing-numbers](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0728-self-dividing-numbers) |
 | [0738-monotone-increasing-digits](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0738-monotone-increasing-digits) |
+| [0869-reordered-power-of-2](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0869-reordered-power-of-2) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1399-count-largest-group](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1399-count-largest-group) |
 | [1492-the-kth-factor-of-n](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1492-the-kth-factor-of-n) |
@@ -111,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0869-reordered-power-of-2](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0869-reordered-power-of-2) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Greedy
 |  |
