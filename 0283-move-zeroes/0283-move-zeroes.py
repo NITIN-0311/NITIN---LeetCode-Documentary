@@ -1,15 +1,20 @@
 class Solution:
-    def moveZeroes(self, nums: List[int]) -> None:
-        l,r=0,0
+    def moveZeroes(self, nums: list[int]) -> None:
+        
+        left, right = 0, 1
 
-        while l<len(nums):
-            print(f"L {l} R {r}")
-            if nums[l]==0:
-                r=l+1
-                while r<len(nums) and nums[r]==0:
-                    r+=1
-                if r>=len(nums):
-                    return nums
-                nums[l],nums[r]=nums[r],nums[l]               
-            l+=1
+        while left < len(nums) and right < len(nums):
+
+            if nums[left] == 0:
+                while right < len(nums)-1 and nums[right] == 0:
+                    right += 1
+    
+                nums[left], nums[right] = nums[right], nums[left]
+
+            left += 1
+            right += 1
+
         return nums
+                
+
+            
