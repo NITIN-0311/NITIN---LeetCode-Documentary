@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0078-subsets) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0283-move-zeroes) |
 | [0594-longest-harmonious-subsequence](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0594-longest-harmonious-subsequence) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1863-sum-of-all-subset-xor-totals) |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0125-valid-palindrome](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0125-valid-palindrome) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0344-reverse-string) |
 | [0541-reverse-string-ii](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0541-reverse-string-ii) |
@@ -55,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0069-sqrtx) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [2540-minimum-common-value](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/2540-minimum-common-value) |
 ## Database
 |  |
