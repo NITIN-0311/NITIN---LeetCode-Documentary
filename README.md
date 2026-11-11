@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0027-remove-element) |
 | [0039-combination-sum](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0078-subsets) |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0027-remove-element) |
 | [0125-valid-palindrome](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0283-move-zeroes) |
