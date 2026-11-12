@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1863-sum-of-all-subset-xor-totals](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2540-minimum-common-value](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/2540-minimum-common-value) |
+| [3467-transform-array-by-parity](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/3467-transform-array-by-parity) |
 ## Two Pointers
 |  |
 | ------- |
@@ -54,12 +55,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0015-3sum) |
 | [0594-longest-harmonious-subsequence](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0594-longest-harmonious-subsequence) |
 | [0869-reordered-power-of-2](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0869-reordered-power-of-2) |
+| [3467-transform-array-by-parity](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/3467-transform-array-by-parity) |
 ## Counting
 |  |
 | ------- |
 | [0594-longest-harmonious-subsequence](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0594-longest-harmonious-subsequence) |
 | [0869-reordered-power-of-2](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0869-reordered-power-of-2) |
 | [1399-count-largest-group](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1399-count-largest-group) |
+| [3467-transform-array-by-parity](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/3467-transform-array-by-parity) |
 ## Binary Search
 |  |
 | ------- |
