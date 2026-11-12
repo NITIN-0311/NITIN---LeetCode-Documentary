@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0283-move-zeroes) |
 | [0594-longest-harmonious-subsequence](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0594-longest-harmonious-subsequence) |
+| [1089-duplicate-zeros](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1089-duplicate-zeros) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2540-minimum-common-value](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/2540-minimum-common-value) |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0344-reverse-string) |
 | [0541-reverse-string-ii](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0541-reverse-string-ii) |
+| [1089-duplicate-zeros](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1089-duplicate-zeros) |
 | [2540-minimum-common-value](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/2540-minimum-common-value) |
 ## Hash Table
 |  |
