@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0392-is-subsequence) |
 | [0541-reverse-string-ii](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0541-reverse-string-ii) |
 | [1089-duplicate-zeros](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1089-duplicate-zeros) |
 | [2540-minimum-common-value](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/2540-minimum-common-value) |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0043-multiply-strings) |
 | [0125-valid-palindrome](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0392-is-subsequence) |
 | [0409-longest-palindrome](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0409-longest-palindrome) |
 | [0541-reverse-string-ii](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0541-reverse-string-ii) |
 | [0771-jewels-and-stones](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0771-jewels-and-stones) |
@@ -100,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0022-generate-parentheses) |
+| [0392-is-subsequence](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0392-is-subsequence) |
 ## Bit Manipulation
 |  |
 | ------- |
