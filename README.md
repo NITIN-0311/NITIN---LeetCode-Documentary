@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0443-string-compression) |
 | [0541-reverse-string-ii](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0541-reverse-string-ii) |
+| [0844-backspace-string-compare](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0844-backspace-string-compare) |
 | [0905-sort-array-by-parity](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0922-sort-array-by-parity-ii) |
 | [1089-duplicate-zeros](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1089-duplicate-zeros) |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0443-string-compression) |
 | [0541-reverse-string-ii](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0541-reverse-string-ii) |
 | [0771-jewels-and-stones](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0771-jewels-and-stones) |
+| [0844-backspace-string-compare](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0844-backspace-string-compare) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -165,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0043-multiply-strings](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0043-multiply-strings) |
 | [0258-add-digits](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0258-add-digits) |
+| [0844-backspace-string-compare](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0844-backspace-string-compare) |
 | [1518-water-bottles](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1518-water-bottles) |
 ## Number Theory
 |  |
@@ -192,4 +195,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1492-the-kth-factor-of-n](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1492-the-kth-factor-of-n) |
+## Stack
+|  |
+| ------- |
+| [0844-backspace-string-compare](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0844-backspace-string-compare) |
 <!---LeetCode Topics End-->
