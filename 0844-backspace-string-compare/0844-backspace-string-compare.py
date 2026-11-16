@@ -7,7 +7,7 @@ class Solution:
             while pointer < len(string):
                 if string[pointer]!='#':
                     q.append(string[pointer])
-                elif q: #and string[pointer] == '#':
+                elif q:
                     q.pop()
                 pointer += 1
             return q
