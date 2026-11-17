@@ -4,7 +4,7 @@ class Solution:
         def bisect_left(left,right):
             while left <= right:
                 mid = (left+right)//2
-                
+                                
                 if nums[mid] >= target:
                     right = mid - 1        
                 else:
@@ -20,9 +20,9 @@ class Solution:
         
         def bisect_right(left,right):
             while left < len(nums) and left <= right:
-                
-                mid = (left+right)//2
-                
+
+                mid = (left+right)//2                                
+
                 if nums[mid] <= target:
                     left = mid + 1        
                 else:
