@@ -148,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1979-find-greatest-common-divisor-of-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [3099-harshad-number](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/3099-harshad-number) |
+| [3870-count-commas-in-range](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/3870-count-commas-in-range) |
 ## Combinatorics
 |  |
 | ------- |
