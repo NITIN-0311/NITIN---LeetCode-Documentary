@@ -1,14 +1,11 @@
 class Solution:
     def checkString(self, s: str) -> bool:
-        left = 0
 
-        while left < len(s):
-            if s[left] != 'a':
-                break
-            left += 1
-
-        while left < len(s):
-            if s[left] == 'a':
+        if len(s) == 1:
+            return True
+            
+        for left in range(len(s)-1):
+            if s[left] == 'b' and s[left+1] == 'a':
                 return False
-            left += 1                
+
         return True
