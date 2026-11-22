@@ -7,9 +7,11 @@ class Solution:
             splitter += 1
 
         if splitter == len(word):
-            return word        
+            return word  
+                  
         prefix = ''
         right = splitter
+        
         while right >= 0:
             prefix = prefix + word[right]
             right -= 1
