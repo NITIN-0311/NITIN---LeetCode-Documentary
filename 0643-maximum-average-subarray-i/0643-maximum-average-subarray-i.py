@@ -4,7 +4,6 @@ class Solution:
         global_max = window        
 
         for right in range(k,len(nums)):
-            print('window ',window)
             window =  window - nums[right-k] + nums[right]
             global_max = max(global_max, window)
 
