@@ -3,10 +3,7 @@ class Solution:
         vowels = set(('a','e','i','o','u'))
 
         window = s[:k]
-        count = 0
-        for char in window:
-            if char in vowels:
-                count += 1
+        count = sum(1 if char in vowels else 0 for char in window)
 
         max_count = count
    
