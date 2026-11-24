@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0189-rotate-array) |
+| [0209-minimum-size-subarray-sum](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0209-minimum-size-subarray-sum) |
 | [0283-move-zeroes](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0349-intersection-of-two-arrays) |
 | [0594-longest-harmonious-subsequence](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0594-longest-harmonious-subsequence) |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0209-minimum-size-subarray-sum) |
 | [0594-longest-harmonious-subsequence](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0594-longest-harmonious-subsequence) |
 | [0643-maximum-average-subarray-i](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0643-maximum-average-subarray-i) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
@@ -102,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0209-minimum-size-subarray-sum](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0209-minimum-size-subarray-sum) |
 | [0349-intersection-of-two-arrays](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0349-intersection-of-two-arrays) |
 | [2540-minimum-common-value](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/2540-minimum-common-value) |
 ## Database
@@ -226,4 +229,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0844-backspace-string-compare](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0844-backspace-string-compare) |
 | [2000-reverse-prefix-of-word](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/2000-reverse-prefix-of-word) |
+## Prefix Sum
+|  |
+| ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0209-minimum-size-subarray-sum) |
 <!---LeetCode Topics End-->
