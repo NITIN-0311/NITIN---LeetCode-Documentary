@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0001-two-sum) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0076-minimum-window-substring](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0076-minimum-window-substring) |
 | [0299-bulls-and-cows](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0299-bulls-and-cows) |
 | [0349-intersection-of-two-arrays](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0349-intersection-of-two-arrays) |
 | [0409-longest-palindrome](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0409-longest-palindrome) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0076-minimum-window-substring](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0076-minimum-window-substring) |
 | [0209-minimum-size-subarray-sum](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0209-minimum-size-subarray-sum) |
 | [0594-longest-harmonious-subsequence](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0594-longest-harmonious-subsequence) |
 | [0643-maximum-average-subarray-i](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0643-maximum-average-subarray-i) |
@@ -132,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0022-generate-parentheses) |
 | [0043-multiply-strings](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0043-multiply-strings) |
+| [0076-minimum-window-substring](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0151-reverse-words-in-a-string) |
 | [0299-bulls-and-cows](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0299-bulls-and-cows) |
