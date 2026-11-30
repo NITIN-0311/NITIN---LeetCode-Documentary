@@ -1,25 +1,18 @@
 class Solution:
     def countGoodSubstrings(self, s: str) -> int:
+        substrings = []
+        for i in range(len(s)-3+1):
+            substrings.append(set(s[i:i+3]))
+        
+        res = 0
 
-        window, substring_lengths = {}, {}
-        left = 0
-        k = 3
-        for right in range(len(s)):
-            char = s[right]
+        for strings in substrings:
+            if len(strings) == 3:
+                res += 1
+        return res
 
-            if char in window and window[char] >= left:
-                left = window[char] + 1
-            
-            window[char] = right                            
-            length = right - left + 1
+        
 
-            if length == k:
-                substring_lengths[length] = substring_lengths.get(length,0) + 1
-                left += 1
-
-        if substring_lengths:
-            return substring_lengths[k]
-        return 0
 
 
                 
