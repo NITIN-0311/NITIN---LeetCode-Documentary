@@ -3,6 +3,7 @@ class Solution:
 
         window, substring_lengths = {}, {}
         left = 0
+        k = 3
         for right in range(len(s)):
             char = s[right]
 
@@ -12,12 +13,12 @@ class Solution:
             window[char] = right                            
             length = right - left + 1
 
-            if length == 3:
+            if length == k:
                 substring_lengths[length] = substring_lengths.get(length,0) + 1
                 left += 1
 
-        if 3 in substring_lengths:
-            return substring_lengths[3]
+        if substring_lengths:
+            return substring_lengths[k]
         return 0
 
 
