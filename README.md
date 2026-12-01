@@ -169,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0078-subsets) |
 | [0231-power-of-two](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0231-power-of-two) |
+| [0342-power-of-four](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0342-power-of-four) |
 | [0401-binary-watch](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0401-binary-watch) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Math
@@ -182,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0263-ugly-number) |
 | [0326-power-of-three](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0509-fibonacci-number) |
 | [0670-maximum-swap](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0670-maximum-swap) |
 | [0728-self-dividing-numbers](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0728-self-dividing-numbers) |
@@ -230,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0231-power-of-two](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0509-fibonacci-number) |
 ## Newton's Method
 |  |
