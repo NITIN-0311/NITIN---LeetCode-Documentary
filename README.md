@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0443-string-compression) |
 | [0541-reverse-string-ii](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0541-reverse-string-ii) |
+| [0633-sum-of-square-numbers](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0633-sum-of-square-numbers) |
 | [0844-backspace-string-compare](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0844-backspace-string-compare) |
 | [0905-sort-array-by-parity](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0922-sort-array-by-parity-ii) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0209-minimum-size-subarray-sum) |
 | [0349-intersection-of-two-arrays](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0349-intersection-of-two-arrays) |
+| [0633-sum-of-square-numbers](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0633-sum-of-square-numbers) |
 | [1004-max-consecutive-ones-iii](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1004-max-consecutive-ones-iii) |
 | [2540-minimum-common-value](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/2540-minimum-common-value) |
 ## Database
@@ -186,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0509-fibonacci-number) |
+| [0633-sum-of-square-numbers](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0633-sum-of-square-numbers) |
 | [0670-maximum-swap](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0670-maximum-swap) |
 | [0728-self-dividing-numbers](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0728-self-dividing-numbers) |
 | [0738-monotone-increasing-digits](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0738-monotone-increasing-digits) |
