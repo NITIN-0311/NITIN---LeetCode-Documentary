@@ -176,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0007-reverse-integer) |
+| [0009-palindrome-number](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0009-palindrome-number) |
 | [0043-multiply-strings](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0043-multiply-strings) |
 | [0069-sqrtx](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0189-rotate-array) |
