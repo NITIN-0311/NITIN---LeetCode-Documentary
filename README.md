@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0189-rotate-array) |
+| [0200-number-of-islands](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0209-minimum-size-subarray-sum) |
 | [0283-move-zeroes](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0349-intersection-of-two-arrays) |
@@ -281,14 +282,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0733-flood-fill) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0733-flood-fill) |
 ## Matrix
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0733-flood-fill) |
 ## Tree
 |  |
@@ -318,4 +322,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0503-next-greater-element-ii](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0503-next-greater-element-ii) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
