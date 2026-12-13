@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0209-minimum-size-subarray-sum) |
 | [0283-move-zeroes](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0283-move-zeroes) |
+| [0347-top-k-frequent-elements](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0349-intersection-of-two-arrays) |
 | [0503-next-greater-element-ii](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0503-next-greater-element-ii) |
 | [0594-longest-harmonious-subsequence](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0594-longest-harmonious-subsequence) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0076-minimum-window-substring](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0076-minimum-window-substring) |
 | [0299-bulls-and-cows](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0299-bulls-and-cows) |
+| [0347-top-k-frequent-elements](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0349-intersection-of-two-arrays) |
 | [0409-longest-palindrome](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0409-longest-palindrome) |
 | [0594-longest-harmonious-subsequence](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0594-longest-harmonious-subsequence) |
@@ -99,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0018-4sum) |
+| [0347-top-k-frequent-elements](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0349-intersection-of-two-arrays) |
 | [0594-longest-harmonious-subsequence](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0594-longest-harmonious-subsequence) |
 | [0869-reordered-power-of-2](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0869-reordered-power-of-2) |
@@ -109,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0299-bulls-and-cows](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0299-bulls-and-cows) |
+| [0347-top-k-frequent-elements](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0347-top-k-frequent-elements) |
 | [0594-longest-harmonious-subsequence](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0594-longest-harmonious-subsequence) |
 | [0869-reordered-power-of-2](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0869-reordered-power-of-2) |
 | [1399-count-largest-group](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1399-count-largest-group) |
@@ -310,6 +314,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0347-top-k-frequent-elements) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Binary Tree
 |  |
@@ -327,4 +332,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0200-number-of-islands) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
