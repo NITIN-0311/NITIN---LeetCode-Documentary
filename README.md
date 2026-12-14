@@ -152,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0022-generate-parentheses) |
 | [0043-multiply-strings](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0043-multiply-strings) |
+| [0072-edit-distance](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0151-reverse-words-in-a-string) |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0022-generate-parentheses) |
+| [0072-edit-distance](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0072-edit-distance) |
 | [0392-is-subsequence](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1137-n-th-tribonacci-number) |
