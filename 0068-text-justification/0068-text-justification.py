@@ -2,7 +2,6 @@ class Solution:
     def fullJustify(self, words: list[str], maxWidth: int) -> list[str]:
         
         para = []
-
         i = 0
 
         def required_line_width(line_width,current_line,i):
@@ -18,21 +17,18 @@ class Solution:
 
                 required_width = line_length + len(words[j]) + len(current_line)                
                 line_length += len(words[j])
-                current_line.append(words[j])                                
+                current_line.append(words[j]) 
+
                 j += 1
 
-            if j == len(words) : 
-                last_line = ' '.join(current_line)
-                spaces = ' ' * (maxWidth - len(last_line)) 
-                para.append((last_line+spaces))
-                return para
-
-            if len(current_line) == 1:
+            if j == len(words) or len(current_line) == 1: 
                 line = ' '.join(current_line)
-                spaces = ' ' * (maxWidth - len(line)) 
-                para.append((line+spaces))
+                spaces = ' ' * (maxWidth - len(line))
+                
+                para.append(line+spaces)
+
             else:
-                white_space_len = maxWidth - line_length 
+                white_space_len = (maxWidth - line_length) 
 
                 spaces = white_space_len // (len(current_line)-1)
                 extra_spaces = white_space_len % (len(current_line)-1)
