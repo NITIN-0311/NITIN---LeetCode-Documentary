@@ -8,7 +8,6 @@ class Solution:
         directions = ((0,1), (1,0), (-1,0), (0,-1))
 
         def dfs(i,j):
-            print('dfs')
             if (m,n) in visited:
                 return
 
@@ -25,7 +24,6 @@ class Solution:
         for i in range(m):
             for j in range(n):
                 if grid[i][j] == '1' and (i,j) not in visited:
-                    print('call')
                     dfs(i,j)
                     count += 1
         return count
