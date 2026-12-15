@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0039-combination-sum](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0046-permutations) |
+| [0068-text-justification](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0068-text-justification) |
 | [0078-subsets](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0022-generate-parentheses) |
 | [0043-multiply-strings](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0043-multiply-strings) |
+| [0068-text-justification](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0068-text-justification) |
 | [0072-edit-distance](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0125-valid-palindrome) |
@@ -244,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0043-multiply-strings) |
+| [0068-text-justification](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0068-text-justification) |
 | [0258-add-digits](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0258-add-digits) |
 | [0844-backspace-string-compare](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0844-backspace-string-compare) |
 | [1518-water-bottles](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1518-water-bottles) |
