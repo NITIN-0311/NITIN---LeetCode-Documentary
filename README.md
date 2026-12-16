@@ -180,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0022-generate-parentheses) |
+| [0062-unique-paths](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0062-unique-paths) |
 | [0072-edit-distance](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0072-edit-distance) |
 | [0392-is-subsequence](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0509-fibonacci-number) |
@@ -201,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0009-palindrome-number) |
 | [0043-multiply-strings](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0043-multiply-strings) |
+| [0062-unique-paths](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0231-power-of-two) |
@@ -229,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Combinatorics
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0062-unique-paths) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Enumeration
 |  |
