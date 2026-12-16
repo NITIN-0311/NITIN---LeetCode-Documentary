@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0068-text-justification](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0068-text-justification) |
 | [0078-subsets](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -186,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0022-generate-parentheses) |
 | [0062-unique-paths](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0062-unique-paths) |
 | [0072-edit-distance](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0072-edit-distance) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0392-is-subsequence](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1137-n-th-tribonacci-number) |
