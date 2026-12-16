@@ -1,10 +1,8 @@
 class Solution:
     def countGoodStrings(self, low: int, high: int, zero: int, one: int) -> int:
-        count = 0
         dp = {}
-        @cache
         def buildRecursive(length):
-            nonlocal count, dp
+            nonlocal dp
 
             if length > high:
                 return 0
