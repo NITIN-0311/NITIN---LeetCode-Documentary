@@ -199,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1137-n-th-tribonacci-number](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1137-n-th-tribonacci-number) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [2466-count-ways-to-build-good-strings](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/2466-count-ways-to-build-good-strings) |
 ## Bit Manipulation
 |  |
 | ------- |
