@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0594-longest-harmonious-subsequence](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0594-longest-harmonious-subsequence) |
 | [0643-maximum-average-subarray-i](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0643-maximum-average-subarray-i) |
 | [0733-flood-fill](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0733-flood-fill) |
+| [0860-lemonade-change](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0860-lemonade-change) |
 | [0905-sort-array-by-parity](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0922-sort-array-by-parity-ii) |
 | [1004-max-consecutive-ones-iii](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1004-max-consecutive-ones-iii) |
@@ -249,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0455-assign-cookies) |
 | [0670-maximum-swap](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0670-maximum-swap) |
 | [0738-monotone-increasing-digits](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0738-monotone-increasing-digits) |
+| [0860-lemonade-change](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0860-lemonade-change) |
 ## Simulation
 |  |
 | ------- |
