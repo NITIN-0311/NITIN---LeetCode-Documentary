@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0039-combination-sum](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0046-permutations) |
+| [0049-group-anagrams](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0049-group-anagrams) |
 | [0068-text-justification](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0068-text-justification) |
 | [0078-subsets](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0049-group-anagrams](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0076-minimum-window-substring) |
 | [0299-bulls-and-cows](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0299-bulls-and-cows) |
 | [0347-top-k-frequent-elements](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0347-top-k-frequent-elements) |
@@ -110,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0018-4sum) |
+| [0049-group-anagrams](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0049-group-anagrams) |
 | [0347-top-k-frequent-elements](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0455-assign-cookies) |
@@ -164,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0022-generate-parentheses) |
 | [0043-multiply-strings](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0043-multiply-strings) |
+| [0049-group-anagrams](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0049-group-anagrams) |
 | [0068-text-justification](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0068-text-justification) |
 | [0072-edit-distance](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0076-minimum-window-substring) |
