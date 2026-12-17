@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0455-assign-cookies) |
+| [0485-max-consecutive-ones](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0485-max-consecutive-ones) |
 | [0503-next-greater-element-ii](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0503-next-greater-element-ii) |
 | [0594-longest-harmonious-subsequence](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0594-longest-harmonious-subsequence) |
 | [0643-maximum-average-subarray-i](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0643-maximum-average-subarray-i) |
