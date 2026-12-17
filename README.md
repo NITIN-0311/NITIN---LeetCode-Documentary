@@ -318,11 +318,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0100-same-tree) |
 | [0200-number-of-islands](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0733-flood-fill) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0100-same-tree) |
 | [0200-number-of-islands](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0733-flood-fill) |
 ## Matrix
@@ -333,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0100-same-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Design
 |  |
@@ -350,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0100-same-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Data Stream
 |  |
