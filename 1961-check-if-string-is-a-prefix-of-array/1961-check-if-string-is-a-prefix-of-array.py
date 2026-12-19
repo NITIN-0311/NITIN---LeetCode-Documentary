@@ -1,6 +1,6 @@
 class Solution:
     def isPrefixString(self, s: str, words: list[str]) -> bool:
-        if s == '' and len(words) > 0 and words[0] == '':
+        if s == '' and (len(words) > 0 and words[0] == ''):
             return True
 
         right = 0
