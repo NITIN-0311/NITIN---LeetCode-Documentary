@@ -5,14 +5,11 @@ class Solution:
         lightest = len(people)-1
         heaviest = 0
         boats = 0
-        boarded = 0
         while heaviest <= lightest:
-            print('boarded ',boarded)
             people_count = 0
             boatweight = 0
 
             while (heaviest <= lightest) and (people_count < people_limit) and (boatweight + people[heaviest] <= limit) :
-                boarded += 1
                 boatweight += people[heaviest]
                 people_count += 1
                 heaviest += 1
@@ -21,7 +18,6 @@ class Solution:
                 boatweight += people[lightest]
                 people_count += 1
                 lightest -=1
-                boarded += 1
 
             boats += 1
 
