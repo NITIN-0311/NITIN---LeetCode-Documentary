@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0503-next-greater-element-ii) |
 | [0594-longest-harmonious-subsequence](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0594-longest-harmonious-subsequence) |
 | [0643-maximum-average-subarray-i](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0643-maximum-average-subarray-i) |
+| [0713-subarray-product-less-than-k](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0713-subarray-product-less-than-k) |
 | [0733-flood-fill](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0733-flood-fill) |
 | [0860-lemonade-change](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0860-lemonade-change) |
 | [0905-sort-array-by-parity](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0905-sort-array-by-parity) |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0209-minimum-size-subarray-sum) |
 | [0594-longest-harmonious-subsequence](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0594-longest-harmonious-subsequence) |
 | [0643-maximum-average-subarray-i](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0643-maximum-average-subarray-i) |
+| [0713-subarray-product-less-than-k](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1004-max-consecutive-ones-iii) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -144,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0209-minimum-size-subarray-sum) |
 | [0349-intersection-of-two-arrays](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0349-intersection-of-two-arrays) |
 | [0633-sum-of-square-numbers](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0633-sum-of-square-numbers) |
+| [0713-subarray-product-less-than-k](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1004-max-consecutive-ones-iii) |
 | [2540-minimum-common-value](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/2540-minimum-common-value) |
 ## Database
@@ -308,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0209-minimum-size-subarray-sum) |
+| [0713-subarray-product-less-than-k](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1004-max-consecutive-ones-iii) |
 | [1732-find-the-highest-altitude](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1732-find-the-highest-altitude) |
 ## Memoization
