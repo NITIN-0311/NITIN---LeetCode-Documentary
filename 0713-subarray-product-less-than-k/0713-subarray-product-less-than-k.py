@@ -8,7 +8,6 @@ class Solution:
             while window >= k and left <= right:
                 window = window // nums[left]
                 left += 1
-            print('left ',left,' right ',right)
             subarrays += (right-left+1)
 
         return subarrays
