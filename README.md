@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1652-defuse-the-bomb](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1652-defuse-the-bomb) |
 | [1732-find-the-highest-altitude](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1732-find-the-highest-altitude) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2540-minimum-common-value](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/2540-minimum-common-value) |
 | [3101-count-alternating-subarrays](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/3101-count-alternating-subarrays) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0905-sort-array-by-parity](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0922-sort-array-by-parity-ii) |
 | [1089-duplicate-zeros](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1089-duplicate-zeros) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2000-reverse-prefix-of-word](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/2000-reverse-prefix-of-word) |
 | [2540-minimum-common-value](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/2540-minimum-common-value) |
 ## Hash Table
@@ -189,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2000-reverse-prefix-of-word](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/2000-reverse-prefix-of-word) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 ## Dynamic Programming
