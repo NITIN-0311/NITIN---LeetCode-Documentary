@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0643-maximum-average-subarray-i) |
 | [0713-subarray-product-less-than-k](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0713-subarray-product-less-than-k) |
 | [0733-flood-fill](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0733-flood-fill) |
+| [0746-min-cost-climbing-stairs](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0746-min-cost-climbing-stairs) |
 | [0860-lemonade-change](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0905-sort-array-by-parity) |
@@ -213,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0392-is-subsequence](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0509-fibonacci-number) |
+| [0746-min-cost-climbing-stairs](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0746-min-cost-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1137-n-th-tribonacci-number) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
