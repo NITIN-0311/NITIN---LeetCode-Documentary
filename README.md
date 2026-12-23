@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0594-longest-harmonious-subsequence](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0594-longest-harmonious-subsequence) |
 | [0643-maximum-average-subarray-i](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0643-maximum-average-subarray-i) |
 | [0713-subarray-product-less-than-k](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0713-subarray-product-less-than-k) |
+| [0718-maximum-length-of-repeated-subarray](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0733-flood-fill](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0733-flood-fill) |
 | [0746-min-cost-climbing-stairs](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0746-min-cost-climbing-stairs) |
 | [0860-lemonade-change](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0860-lemonade-change) |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0594-longest-harmonious-subsequence](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0594-longest-harmonious-subsequence) |
 | [0643-maximum-average-subarray-i](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0643-maximum-average-subarray-i) |
 | [0713-subarray-product-less-than-k](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0713-subarray-product-less-than-k) |
+| [0718-maximum-length-of-repeated-subarray](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [1004-max-consecutive-ones-iii](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1004-max-consecutive-ones-iii) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -162,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0349-intersection-of-two-arrays) |
 | [0633-sum-of-square-numbers](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0633-sum-of-square-numbers) |
 | [0713-subarray-product-less-than-k](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0713-subarray-product-less-than-k) |
+| [0718-maximum-length-of-repeated-subarray](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [1004-max-consecutive-ones-iii](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1004-max-consecutive-ones-iii) |
 | [2540-minimum-common-value](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/2540-minimum-common-value) |
 ## Database
@@ -220,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0392-is-subsequence](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0509-fibonacci-number) |
+| [0718-maximum-length-of-repeated-subarray](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0746-min-cost-climbing-stairs](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0746-min-cost-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1137-n-th-tribonacci-number) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
@@ -424,4 +428,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0881-boats-to-save-people) |
+## Rolling Hash
+|  |
+| ------- |
+| [0718-maximum-length-of-repeated-subarray](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0718-maximum-length-of-repeated-subarray) |
+## Hash Function
+|  |
+| ------- |
+| [0718-maximum-length-of-repeated-subarray](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0718-maximum-length-of-repeated-subarray) |
 <!---LeetCode Topics End-->
