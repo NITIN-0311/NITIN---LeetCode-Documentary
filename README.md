@@ -212,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -271,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3099-harshad-number](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/3099-harshad-number) |
 | [3101-count-alternating-subarrays](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/3101-count-alternating-subarrays) |
 | [3870-count-commas-in-range](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/3870-count-commas-in-range) |
+| [3894-traffic-signal-color](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/3894-traffic-signal-color) |
 ## Combinatorics
 |  |
 | ------- |
@@ -301,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0844-backspace-string-compare](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0844-backspace-string-compare) |
 | [1518-water-bottles](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1518-water-bottles) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
