@@ -12,21 +12,15 @@ class Solution:
             nonlocal res
 
             if (node.left is None) and (node.right is None):
-                path.append(str(node.val))
-                res.append('->'.join(path[:]))
-                path.pop()
+                res.append('->'.join(path[:]+[str(node.val)]))
                 return
             
             if not node.right is None:
-                path.append(str(node.val))
-                explore(node.right,path)
-                path.pop()
+                explore(node.right,path + [str(node.val)])
 
             
             if not node.left is None:
-                path.append(str(node.val))
-                explore(node.left,path)
-                path.pop()
+                explore(node.left,path + [str(node.val)])
 
         explore(root,[])
 
