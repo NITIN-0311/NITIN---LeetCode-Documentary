@@ -179,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0078-subsets) |
+| [0257-binary-tree-paths](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0257-binary-tree-paths) |
 | [0401-binary-watch](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0401-binary-watch) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## String
@@ -195,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0151-reverse-words-in-a-string) |
+| [0257-binary-tree-paths](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0257-binary-tree-paths) |
 | [0299-bulls-and-cows](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0299-bulls-and-cows) |
 | [0344-reverse-string](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0392-is-subsequence) |
@@ -359,6 +361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0100-same-tree) |
 | [0200-number-of-islands](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0200-number-of-islands) |
+| [0257-binary-tree-paths](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0257-binary-tree-paths) |
 | [0733-flood-fill](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0733-flood-fill) |
 ## Breadth-First Search
 |  |
@@ -375,6 +378,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0100-same-tree) |
+| [0257-binary-tree-paths](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0257-binary-tree-paths) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Design
 |  |
@@ -393,6 +397,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0100-same-tree) |
+| [0257-binary-tree-paths](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0257-binary-tree-paths) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Data Stream
 |  |
