@@ -1,5 +1,3 @@
 class Solution:
     def hammingWeight(self, n: int) -> int:
-        binary = f'{n:b}'
-
-        return binary.count('1')
+        return  f'{n:b}'.count('1')
