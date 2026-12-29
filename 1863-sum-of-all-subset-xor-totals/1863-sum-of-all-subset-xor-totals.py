@@ -1,29 +1,19 @@
 class Solution:
-    def subsetXORSum(self, nums: List[int]) -> int:
-        res,temp=[],[]
-        def cal_xor(arr):
-            s=0
-            for a in arr:
-                s = s^a
-            return s
-        
-        total=0
-        def sumXor(index,temp):
-            print(temp)
-            if index==len(nums):
-                #res.append(temp[:])
+    def subsetXORSum(self, nums: list[int]) -> int:
+        res = 0
+        def generate(pos,total,path):
+            nonlocal res
+            if pos >= len(nums):
+                res = res + total
                 return
-                      
-            temp.append(nums[index])
-            res.append(temp[:])
-            sumXor(index+1,temp)
-            temp.pop()
 
-            sumXor(index+1,temp)
+            path.append(nums[pos])
+            generate(pos+1,total ^ nums[pos],path)
+            path.pop()
 
-        sumXor(0,[])
+            generate(pos+1,total,path)
 
-        for subsets in res:
-            total += cal_xor(subsets)
-        return total
+        generate(0,0,[])
+        return res
+
 
