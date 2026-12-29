@@ -181,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0078-subsets) |
 | [0257-binary-tree-paths](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0257-binary-tree-paths) |
 | [0401-binary-watch](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0401-binary-watch) |
+| [0784-letter-case-permutation](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0784-letter-case-permutation) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## String
 |  |
@@ -205,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0443-string-compression) |
 | [0541-reverse-string-ii](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0541-reverse-string-ii) |
 | [0771-jewels-and-stones](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0771-jewels-and-stones) |
+| [0784-letter-case-permutation](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0784-letter-case-permutation) |
 | [0844-backspace-string-compare](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0844-backspace-string-compare) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -239,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0342-power-of-four) |
 | [0401-binary-watch](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0401-binary-watch) |
+| [0784-letter-case-permutation](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0784-letter-case-permutation) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Math
