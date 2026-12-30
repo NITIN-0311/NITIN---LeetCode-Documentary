@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0068-text-justification](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0068-text-justification) |
 | [0078-subsets](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0090-subsets-ii](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0090-subsets-ii) |
 | [0118-pascals-triangle](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -180,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0046-permutations) |
 | [0077-combinations](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0078-subsets) |
+| [0090-subsets-ii](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0090-subsets-ii) |
 | [0257-binary-tree-paths](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0257-binary-tree-paths) |
 | [0401-binary-watch](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0401-binary-watch) |
 | [0784-letter-case-permutation](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0784-letter-case-permutation) |
@@ -239,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0078-subsets) |
+| [0090-subsets-ii](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0090-subsets-ii) |
 | [0191-number-of-1-bits](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0342-power-of-four) |
