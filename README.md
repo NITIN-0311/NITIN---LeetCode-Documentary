@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0209-minimum-size-subarray-sum) |
 | [0283-move-zeroes](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0287-find-the-duplicate-number) |
 | [0347-top-k-frequent-elements](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0455-assign-cookies) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0392-is-subsequence) |
@@ -164,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0209-minimum-size-subarray-sum) |
+| [0287-find-the-duplicate-number](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0349-intersection-of-two-arrays) |
 | [0633-sum-of-square-numbers](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0633-sum-of-square-numbers) |
 | [0713-subarray-product-less-than-k](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0713-subarray-product-less-than-k) |
@@ -247,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0090-subsets-ii) |
 | [0191-number-of-1-bits](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0231-power-of-two) |
+| [0287-find-the-duplicate-number](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0287-find-the-duplicate-number) |
 | [0342-power-of-four](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0342-power-of-four) |
 | [0401-binary-watch](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0401-binary-watch) |
 | [0491-non-decreasing-subsequences](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0491-non-decreasing-subsequences) |
@@ -461,4 +465,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0718-maximum-length-of-repeated-subarray) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
