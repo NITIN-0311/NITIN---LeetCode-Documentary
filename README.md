@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0485-max-consecutive-ones) |
+| [0491-non-decreasing-subsequences](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0491-non-decreasing-subsequences) |
 | [0503-next-greater-element-ii](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0503-next-greater-element-ii) |
 | [0594-longest-harmonious-subsequence](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0594-longest-harmonious-subsequence) |
 | [0643-maximum-average-subarray-i](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0643-maximum-average-subarray-i) |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0349-intersection-of-two-arrays) |
 | [0409-longest-palindrome](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0409-longest-palindrome) |
+| [0491-non-decreasing-subsequences](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0491-non-decreasing-subsequences) |
 | [0594-longest-harmonious-subsequence](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0594-longest-harmonious-subsequence) |
 | [0771-jewels-and-stones](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0771-jewels-and-stones) |
 | [0869-reordered-power-of-2](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0869-reordered-power-of-2) |
@@ -184,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0090-subsets-ii) |
 | [0257-binary-tree-paths](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0257-binary-tree-paths) |
 | [0401-binary-watch](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0401-binary-watch) |
+| [0491-non-decreasing-subsequences](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0491-non-decreasing-subsequences) |
 | [0784-letter-case-permutation](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0784-letter-case-permutation) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## String
@@ -246,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0342-power-of-four) |
 | [0401-binary-watch](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0401-binary-watch) |
+| [0491-non-decreasing-subsequences](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0491-non-decreasing-subsequences) |
 | [0784-letter-case-permutation](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0784-letter-case-permutation) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1863-sum-of-all-subset-xor-totals) |
