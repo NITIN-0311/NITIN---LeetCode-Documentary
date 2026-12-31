@@ -9,11 +9,8 @@ class Solution:
                 res = (res * 10) + (ord(s[i]) - 48)                
                 i += 1
             if res > 0:
-                print(res)
                 if prev >= res:  
-                    print(prev,' ',res)                  
                     return False
                 prev = res  
-                
             i += 1
         return True
