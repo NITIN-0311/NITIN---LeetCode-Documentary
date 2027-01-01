@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1863-sum-of-all-subset-xor-totals](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/2104-sum-of-subarray-ranges) |
 | [2540-minimum-common-value](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/2540-minimum-common-value) |
 | [3101-count-alternating-subarrays](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/3101-count-alternating-subarrays) |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1399-count-largest-group](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1399-count-largest-group) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2540-minimum-common-value](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/2540-minimum-common-value) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sliding Window
@@ -155,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0869-reordered-power-of-2](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0869-reordered-power-of-2) |
 | [1399-count-largest-group](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1399-count-largest-group) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3467-transform-array-by-parity](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/3467-transform-array-by-parity) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Binary Search
@@ -226,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2000-reverse-prefix-of-word](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/2000-reverse-prefix-of-word) |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/2042-check-if-numbers-are-ascending-in-a-sentence) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/3561-resulting-string-after-adjacent-removals) |
