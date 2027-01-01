@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2540-minimum-common-value](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/2540-minimum-common-value) |
 | [3101-count-alternating-subarrays](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/3101-count-alternating-subarrays) |
 | [3467-transform-array-by-parity](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/3467-transform-array-by-parity) |
+| [3925-concatenate-array-with-reverse](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/3925-concatenate-array-with-reverse) |
 ## Two Pointers
 |  |
 | ------- |
@@ -332,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1518-water-bottles](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1518-water-bottles) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3894-traffic-signal-color](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/3894-traffic-signal-color) |
+| [3925-concatenate-array-with-reverse](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/3925-concatenate-array-with-reverse) |
 ## Number Theory
 |  |
 | ------- |
