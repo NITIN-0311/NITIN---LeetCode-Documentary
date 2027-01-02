@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0869-reordered-power-of-2](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0869-reordered-power-of-2) |
 | [1399-count-largest-group](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1399-count-largest-group) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1679-max-number-of-k-sum-pairs) |
+| [1796-second-largest-digit-in-a-string](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1796-second-largest-digit-in-a-string) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2540-minimum-common-value](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/2540-minimum-common-value) |
@@ -226,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0844-backspace-string-compare](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/0844-backspace-string-compare) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [1796-second-largest-digit-in-a-string](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1796-second-largest-digit-in-a-string) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2000-reverse-prefix-of-word](https://github.com/NITIN-0311/NITIN---LeetCode-Documentary/tree/master/2000-reverse-prefix-of-word) |
