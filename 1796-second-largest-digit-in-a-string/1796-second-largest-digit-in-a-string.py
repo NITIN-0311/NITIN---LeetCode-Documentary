@@ -5,11 +5,8 @@ class Solution:
             if c.isdigit():
                 nums.add(c)
         
-        res = sorted(nums,reverse=True)
-        print(res)
-        if len(res) <= 1:
+        if len(nums) <= 1:
             return -1
-
-        return int(res[1])
+        return int(sorted(nums,reverse=True)[1])
         
         
